@@ -17,7 +17,7 @@ Bed files were also generated for the genes, and uploaded in GREAT with a backgr
 
 ## Pipeline
 
-![Pipeline](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/Figure1_20190503.png)
+![Pipeline](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Figure1_20190503.png)
 
 ## Pages
 Step 1A [Loading the data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Combine-and-Cluster)
