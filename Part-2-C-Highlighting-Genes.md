@@ -3,7 +3,7 @@ When running the data we can ask it wether a certain set of genes ar emore appea
 
 Make sure that the genes you want to highlight are in the same type as the data. Meaning Ensembl IDs wont highlight in Gene SYMBOLS.
 
-![Highlight_genes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/Highlight_genes.png)
+![Highlight_genes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Highlight_genes.png)
 
 ## Links
 [HighlightGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/HighlightGeneSets)
