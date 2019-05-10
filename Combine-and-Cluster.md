@@ -1,5 +1,6 @@
 
-Manage Gene-Sets
+# Manage Gene-Sets
+
 If the data is as desired, you can continue with the combinePathway function, if not we can select types of interest using managePathways. In this case we are interested in Disease Ontology and Go Biological Process, so we managePathways to keep those data types and remove the others.
 
 ```{r Great with Background manage clusters}
