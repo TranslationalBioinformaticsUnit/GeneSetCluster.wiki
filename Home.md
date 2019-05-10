@@ -22,7 +22,7 @@ Bed files were also generated for the genes, and uploaded in GREAT with a backgr
 ## Pages
 Step 1A [Loading the data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Combine-and-Cluster)
 
-Step 1B [Creating an Object](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Creating-an-Object)
+Step 1B [Creating an Object](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-1B-Creating-an-Object)
 
 Step 2 [Combine and Cluster](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Combine-and-Cluster)
 
