@@ -19,6 +19,8 @@ Gene sets from GREAT and IPA can be automatically loaded. All it needs are stand
 
 The remaining info includes: Pvalue cutoff, the minimum number of molecules per Gene-Set (Recommended >= 5), The source, if great was run with a background, the type for GREAT doenst matter as it runs 18 diferent types that the loader automatically assigns. But for IPA its important. The great output is really really large. Recommended is that the topranks be given. Meaning you only look at the top Gene-Sets. The structure structure (e.g. SYMBOL, this is important as the combinePathways check that all the data is in the same structure). As well as the organims (so it can correctly convert the structure, the name has to be of the name of the package installed of which to call. Currently supported is the org.Mm.eg.db and org.Hs.eg.db packages). Last but not least is the seperator. How are the genes combined in a string. 
 
+When Loading the data of different sources, the pipeline allows you to merge objects from different loadings into a new loading. see **MergeObjects**
+
 ## Example Code
 ```{r Great with Background load }
 
@@ -46,3 +48,5 @@ Great.bckgnrd.Object1 <- LoadGeneSets(file_location = Great.files.bckgrnd,
 ## Links
 
 [LoadGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/LoadGeneSets)
+
+[MergeObjects](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/MergeObjects)
