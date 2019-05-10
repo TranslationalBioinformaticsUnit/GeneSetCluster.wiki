@@ -1,5 +1,7 @@
 # R package GeneSetCluster
 
+## Overview 
+
 This is a package meant to be used to cluster together Gene-Sets from pathway tools such as Ingenuity Pathway Aanalysis (IPA) (https://www.qiagenbioinformatics.com/products/ingenuity-pathway-analysis/) and GREAT (http://great.stanford.edu/public/html/index.php). Gene-Sets often appear significant when running such tools with different labels displaying different Gene-Sets.
 
 However, it can become difficult to interpret the output sometimes when the data of several gene sets compared. Furthermore the output data has several limitations: 
