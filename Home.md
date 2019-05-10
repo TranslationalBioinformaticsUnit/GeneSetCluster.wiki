@@ -1,4 +1,4 @@
-This is the demonstration of the R package GeneSetCluster
+# This is the demonstration of the R package GeneSetCluster
 
 This is a package meant to be used to cluster together Gene-Sets from pathway tools such as Ingenuity Pathway Aanalysis (IPA) (https://www.qiagenbioinformatics.com/products/ingenuity-pathway-analysis/) and GREAT (http://great.stanford.edu/public/html/index.php). Gene-Sets often appear significant when running such tools with different labels displaying different Gene-Sets.
 
@@ -13,6 +13,11 @@ The data is taken from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111
 Data has been analysed with Deseq2 pipeline where the data is Transcriptome sequencing of WT and conditional-Tgfbr2 knockout microglia and CNS-repopulating monocyte-derived macrophages from C57BL/6 mouse in triplicates. The genes were picked in a comparison of uG vs Mac in both WT and KO with a 1E-06 pvalue cutoff. Genes were analysed in both IPA with the Canonical pathways and functional annotations were exported into a excel file with default settings. 
 Bed files were also generated for the genes, and uploaded in GREAT with a background of the sequencing samples. All data was exported in tsv format. 
 
+## Pipeline
+
+![Pipeline](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/Figure1_20190503.png)
+
+## Pages
 Step 1A [Loading the data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Combine-and-Cluster)
 
 Step 1B [Creating an Object](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Creating-an-Object)
