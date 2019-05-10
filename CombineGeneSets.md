@@ -8,10 +8,12 @@ CombineGeneSets(Object, combineMethod = "Standard",
   combineMethod.supplied)
 
 ## Arguments
-**Object**	A PathwayObject.
-**combineMethod**	lets the functions know if the standard RR needs to be calculated or the user supplied function.
-
-**combineMethod.supplied**a function which parameter A and parameter B.
+**Object**	
+A PathwayObject.
+**combineMethod**	
+lets the functions know if the standard RR needs to be calculated or the user supplied function.
+**combineMethod.supplied**
+a function which parameter A and parameter B.
 
 ## Value
 a pathwayobject
