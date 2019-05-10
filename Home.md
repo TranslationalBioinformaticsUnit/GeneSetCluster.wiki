@@ -26,5 +26,6 @@ Step 1B [Creating an Object](https://github.com/TranslationalBioinformaticsUnit/
 
 Step 2 [Combine and Cluster](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Combine-and-Cluster)
 
-Step 3 [User supplied distance function](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/User-Supplied-Distance)
+Step 2B [User supplied distance function](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/User-Supplied-Distance)
 
+Step 3 [Exporting Data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-3:-Exporting-data)
