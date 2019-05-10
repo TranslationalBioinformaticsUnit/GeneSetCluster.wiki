@@ -45,4 +45,7 @@ PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
 ```
 ### Links
 [CombineGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/CombineGeneSets)
+
 [ClusterGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/ClusterGeneSets)
+
+[PlotGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/PlotGeneSets)
