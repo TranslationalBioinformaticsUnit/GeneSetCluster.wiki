@@ -3,7 +3,7 @@
 Exports the pathways into a csv file
 
 ## Usage
-WriteGeneSets(Object, file_location = "~/Project9/test/",
+WriteGeneSets(Object, file_location = getwd(),
   name = "IPA_20181123", write = "Both")
 
 ## Arguments
