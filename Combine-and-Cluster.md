@@ -1,0 +1,44 @@
+
+Manage Gene-Sets
+If the data is as desired, you can continue with the combinePathway function, if not we can select types of interest using managePathways. In this case we are interested in Disease Ontology and Go Biological Process, so we managePathways to keep those data types and remove the others.
+
+```{r Great with Background manage clusters}
+
+man.Great.Object1 <- ManageGeneSets(Object = Great.bckgnrd.Object1, 
+                                    keep.type =c("Disease Ontology","GO Biological Process" ), 
+                                    exclude.type="")
+
+
+ShowExperimentdata(Object =man.Great.Object1 )
+ShowMeta(Object =man.Great.Object1 )
+```
+***
+Combine and cluster
+Here we combine and cluster the Gene-Sets. The CombineGeneSets function  calculates the distance between Gene-Sets which is further used for clustering. The distance by default is a Relative Risk (RR), however if desired a user supplied functuon can also be provided (see 1.4.6). The clustering can be done in 6 ways, kmeans, Kmeans per group, mclust, mclust per group, hierarchical, and hierarchical per group. depending on the data different clustering methods work better.
+
+```{r Great with Background combine and cluster }
+
+man.Great.Object2 <- CombineGeneSets(Object = man.Great.Object1)
+man.Great.Object3 <- ClusterGeneSets(Object = man.Great.Object2, 
+                                 clusters = 5, 
+                                 method = "kmeans")
+```
+
+
+***
+Plot The great RR with background clusters
+Using the PlotPathways function Object3 can be plotted into a heatmap with a bar for Group and cluster, allowing you to identify the groups. If desired you can add the annotation of the genes and Gene-Sets names using annotation.mol. Also the data is scaled. When there are very large Gene-Sets involved the scales of the RR can be very large. E.g. some Gene-Sets have a RR of >750 while other small ones are ~30. This makes it difficult to distuingish the different clusters. Use the RRmax function to scale the RR to the max desired. 
+
+
+```{r plotPathways, echo=FALSE}
+PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
+            legend = T,
+            annotation.mol=F,
+            main="Great_Background clustered with Kmeans without scaling \n Disease Ontology and GO Biological Process")
+
+PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
+            legend = T,
+            annotation.mol=F,
+            RR.max = 60,
+            main="Great_Background clustered with Kmeans \n Disease Ontology and GO Biological Process")
+```
