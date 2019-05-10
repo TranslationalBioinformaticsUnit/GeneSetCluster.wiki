@@ -5,9 +5,9 @@ Calcuating the distance between Gene-Sets is by default by calcuting the RR. How
 
 The pipeline creates a matrix with Gene-Sets as rows and Genes as Columns. So any function supplied needs to accommodate the 2 different Gene Sets you want to calculate the distance in between needs to have an A and an B (or X and Y) that takes a vector with 
 
-GeneSet_1 = c(Gene_1 = 0,Gene_2 = 0,Gene_3 = 1,Gene_4 = 0,Gene_5 = 0,Gene_6 = 1,Gene_7 = 1,Gene_8 = 0) 
+**GeneSet_1** = c(Gene_1 = 0,Gene_2 = 0,Gene_3 = 1,Gene_4 = 0,Gene_5 = 0,Gene_6 = 1,Gene_7 = 1,Gene_8 = 0) 
 
-GeneSet_2 = c(Gene_1 = 1,Gene_2 = 1,Gene_3 = 1,Gene_4 = 0,Gene_5 = 0,Gene_6 = 0,Gene_7 = 0,Gene_8 = 0) 
+**GeneSet_2** = c(Gene_1 = 1,Gene_2 = 1,Gene_3 = 1,Gene_4 = 0,Gene_5 = 0,Gene_6 = 0,Gene_7 = 0,Gene_8 = 0) 
 
 Where in this case there 1 gene shared (Gene_3). 
 
