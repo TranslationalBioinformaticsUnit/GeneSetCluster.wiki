@@ -9,7 +9,7 @@ HighlightGeneSets(Object, highligt.genes, name = "Ros")
 **Object**	
 A PathwayObject.
 
-**highligt.genes	**
+**highligt.genes**
 A vector with genes from the subset the user is interested in. e.g. a list of ROS genes.
 
 **name**	
