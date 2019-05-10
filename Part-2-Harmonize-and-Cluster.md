@@ -43,5 +43,6 @@ PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
             RR.max = 60,
             main="Great_Background clustered with Kmeans \n Disease Ontology and GO Biological Process")
 ```
-
+### Links
+[CombineGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/CombineGeneSets)
 [ClusterGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/ClusterGeneSets)
