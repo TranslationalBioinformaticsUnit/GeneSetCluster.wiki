@@ -41,3 +41,8 @@ Great.bckgnrd.Object1 <- LoadGeneSets(file_location = Great.files.bckgrnd,
                               Organism = "org.Mm.eg.db",
                               seperator = ",")
 
+```
+
+## Links
+
+[LoadGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/LoadGeneSets)
