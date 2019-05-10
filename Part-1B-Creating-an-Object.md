@@ -72,3 +72,6 @@ PlotGeneSets(Object = Test.object3, fontsize =5,
             legend = T,
             annotation.mol=F,
             main="Random genes", RR.max = 50)
+```
+
+![Object_creator_test](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Object_creator_test.png)
