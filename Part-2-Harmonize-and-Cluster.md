@@ -43,6 +43,7 @@ PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
             RR.max = 60,
             main="Great_Background clustered with Kmeans \n Disease Ontology and GO Biological Process")
 ```
+![Plotgenes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/plotgenes.png)
 ![Plotgenes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/plotgenes2.png)
 
 
