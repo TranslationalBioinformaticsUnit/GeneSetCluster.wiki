@@ -40,3 +40,4 @@ PlotGeneSets(Object = IPA.Object.J, fontsize =5,
             annotation.mol=F,
             main="Jaccard distance", RR.max = 50)
 ```
+![Jaccard](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/jaccard.png)
