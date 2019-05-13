@@ -30,6 +30,7 @@ man.Great.Object3 <- ClusterGeneSets(Object = man.Great.Object2,
 ## Plot The great RR with background clusters
 Using the PlotPathways function Object3 can be plotted into a heatmap with a bar for Group and cluster, allowing you to identify the groups. If desired you can add the annotation of the genes and Gene-Sets names using annotation.mol. Also the data is scaled. When there are very large Gene-Sets involved the scales of the RR can be very large. E.g. some Gene-Sets have a RR of >750 while other small ones are ~30. This makes it difficult to distuingish the different clusters. Use the RRmax function to scale the RR to the max desired. 
 
+This is followed by exporting the data: [Exporting Data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-3:-Exporting-data)
 
 ```{r plotPathways, echo=FALSE}
 PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
