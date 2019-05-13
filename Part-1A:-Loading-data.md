@@ -21,6 +21,8 @@ The remaining info includes: Pvalue cutoff, the minimum number of molecules per 
 
 When Loading the data of different sources, the pipeline allows you to merge objects from different loadings into a new loading. see **MergeObjects**
 
+This is followed by harmonizing and clustering: [Harmonize and cluster](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-2-Harmonize-and-Cluster)
+
 ## Example Code
 ```{r Great with Background load }
 
