@@ -16,7 +16,7 @@ Where in this case there 1 gene shared (Gene_3).
 
 jaccard <- function(A,B)
 {
-  #The Jaccard similarity index (sometimes called the Jaccard similarity coefficient) compares members 
+  #The Jaccard similarity index compares members 
   #for two sets to see which members are shared and which are distinct. 
   #It's a measure of similarity for the two sets of data, with a range from 0% to 100%. 
   #The higher the percentage, the more similar the two populations.
