@@ -2,9 +2,9 @@
 
 ## Overview 
 
-This is a package meant to be used to cluster together Gene-Sets from pathway tools such as Ingenuity Pathway Aanalysis (IPA) (https://www.qiagenbioinformatics.com/products/ingenuity-pathway-analysis/), GREAT (http://great.stanford.edu/public/html/index.php), GSEA and others. Gene-Sets often appear significant when running such tools with different labels displaying different Gene-Sets.
+This is a package meant to be used to cluster together Gene-Sets from pathway tools such as Ingenuity Pathway Aanalysis (IPA) (https://www.qiagenbioinformatics.com/products/ingenuity-pathway-analysis/), GREAT (http://great.stanford.edu/public/html/index.php), GSEA and others. Gene-Sets often appear significant when running such tools with the different labels representing the biological function of the gene sets.
 
-However, it can become difficult to interpret the output sometimes when the data of several gene sets experiments are compared. Furthermore the output data has several limitations: 
+However, it can become difficult to interpret the output of these tools when the data of several experiments are compared. Moreover, the output data has several limitations: 
 
 1)	Low ratio: where there are only a few genes enriched. 
 2)	High similarity: where the different genes sets that appear have the same genes enriched despite the different labels. 
