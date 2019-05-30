@@ -1,7 +1,7 @@
 
 # Distance calculations using user supplied combinations functions
 
-Calcuating the distance between Gene-Sets is by default by calcuting the RR. However in certain cases the user wants to use a different function to comine the data. The function alows to use a user supplied functions. e.g. the Jaccard similarity index can be used, this calculated the overlap between Gene-sets. Note: Jaccard is quite suitable for larger Gene-Sets but biased in smaller Gene-Sets. 
+Calculating the distance between Gene-Sets is by default calculating the RR. However in certain cases the user wants to use a different function to combine the data. The function allows to use a user supplied functions. e.g. the Jaccard similarity index can be used, this calculated the overlap between Gene-sets. Note: Jaccard is quite suitable for larger Gene-Sets but biased in smaller Gene-Sets. 
 
 The pipeline creates a matrix with Gene-Sets as rows and Genes as Columns. So any function supplied needs to accommodate the 2 different Gene Sets you want to calculate the distance in between needs to have an A and an B (or X and Y) that takes a vector with 
 
