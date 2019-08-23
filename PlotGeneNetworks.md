@@ -3,7 +3,7 @@
 # PlotGeneNetworks
 ## Usage
 
-PlotGeneNetworks.(Object = IPA.object3, labels=T, RRmin = 15)
+PlotGeneNetworks(Object = IPA.object3, labels=T, RRmin = 15)
 
 ## Arguments
 **Object** a PathwayObject
@@ -35,20 +35,20 @@ IPA.object3 <- ClusterGeneSets(Object = IPA.object2,
                                clusters = 7, 
                                method = "kmeans")
 
- PlotGeneNetworks.(Object = IPA.object3, labels=F, RRmin = 0)
+ PlotGeneNetworks(Object = IPA.object3, labels=F, RRmin = 0)
 ```
 ![All RRs with no labels](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Networks_4.png)
 ```{r Plot}
- PlotGeneNetworks.(Object = IPA.object3, labels=T, RRmin = 0)
+ PlotGeneNetworks(Object = IPA.object3, labels=T, RRmin = 0)
 ```
 ![All RRs with labels](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Networks_3.png)
 ```{r Plot}
- PlotGeneNetworks.(Object = IPA.object3, labels=F, RRmin = 15)
+ PlotGeneNetworks(Object = IPA.object3, labels=F, RRmin = 15)
 ```
 ![All pathways with RRs > 15 get an edge without labels](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Networks_1.png)
 
 ```{r Plot}
- PlotGeneNetworks.(Object = IPA.object3, labels=T, RRmin = 15)
+ PlotGeneNetworks(Object = IPA.object3, labels=T, RRmin = 15)
 ```
 
 ![All pathways with RRs > 15 get an edge with labels](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Networks_2.png)
@@ -56,7 +56,7 @@ IPA.object3 <- ClusterGeneSets(Object = IPA.object2,
 
 ```{r Plot}
 labels.idx <- c("Neuroinflammation Signaling Pathway", "Phagosome Maturation", "IL-4 Signaling")
- PlotGeneNetworks.(Object = IPA.object3, labels=labels.idx, RRmin = 15)
+ PlotGeneNetworks(Object = IPA.object3, labels=labels.idx, RRmin = 15)
 ```
 ![All pathways with RRs > 15 get an edge with specific labels](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Networks_5.png)
 
