@@ -53,6 +53,16 @@ PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
 ![Plotgenes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/plotgenes.png)
 ![Plotgenes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/plotgenes2.png)
 
+***
+## PlotGeneNetworks
+Using the PlotGeneNetworks function the clusters can be visualized in a network. Its important to set a RR relation, meaning that if the RRmin is set to 0, any Gene set combo that has an distance larger than 0 between them will get an edge. The labels of the gene sets can be added if desired. 
+
+```{r Plot}
+labels.idx <- c("Neuroinflammation Signaling Pathway", "Phagosome Maturation", "IL-4 Signaling")
+ PlotGeneNetworks(Object = IPA.object3, labels=labels.idx, RRmin = 15)
+```
+![All pathways with RRs > 15 get an edge with specific labels](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Networks_5.png)
+
 
 ### Links
 [CombineGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/CombineGeneSets)
@@ -62,3 +72,5 @@ PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
 [ClusterGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/ClusterGeneSets)
 
 [PlotGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/PlotGeneSets)
+
+[PlotGeneNetworks](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/PlotGeneNetworks)
