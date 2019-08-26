@@ -30,6 +30,8 @@ OptimalGeneSets(object = man.Great.Object2, method = "silhouette", max_cluster= 
 
 ```
 
+![clusterssilhouette](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/EEWING_Optimal_clusterssilhouette.png)
+
 ## Cluster Gene sets 
 The clustering can be done in 4 ways, kmeans, Kmeans per group, hierarchical, and hierarchical per group. depending on the data different clustering methods work better.
 
