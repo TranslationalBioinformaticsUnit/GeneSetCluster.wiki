@@ -1,7 +1,7 @@
 
 ## Manage Gene-Sets
 
-If the data is as desired, you can continue with the combinePathway function, if not we can select types of interest using managePathways. In this case we are interested in Disease Ontology and Go Biological Process, so we managePathways to keep those data types and remove the others.
+If the data is as desired, you can continue with the CombineGeneSets function, if not we can select types of interest using managePathways. In this case we are interested in Disease Ontology and Go Biological Process, so we managePathways to keep those data types and remove the others.
 
 ```{r Great with Background manage clusters}
 
@@ -14,12 +14,18 @@ ShowExperimentdata(Object =man.Great.Object1 )
 ShowMeta(Object =man.Great.Object1 )
 ```
 ***
-## Combine and cluster
+## Combine, and cluster
 Here we combine and cluster the Gene-Sets. The CombineGeneSets function  calculates the distance between Gene-Sets which is further used for clustering. The distance by default is a Relative Risk (RR), however if desired a user supplied functuon can also be provided (see 1.4.6). The clustering can be done in 6 ways, kmeans, Kmeans per group, mclust, mclust per group, hierarchical, and hierarchical per group. depending on the data different clustering methods work better.
 
-```{r Great with Background combine and cluster }
+```{r Great with Background combine }
 
 man.Great.Object2 <- CombineGeneSets(Object = man.Great.Object1)
+
+```
+## Optimal number of clusters
+Once we have combined the gene-sets we need to determine the optimal number of clusters, to do this we use the function OptimalGeneSets
+
+```{r Great with Background cluster }
 man.Great.Object3 <- ClusterGeneSets(Object = man.Great.Object2, 
                                  clusters = 5, 
                                  method = "kmeans")
@@ -50,6 +56,8 @@ PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
 
 ### Links
 [CombineGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/CombineGeneSets)
+
+[OptimalGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/OptimalGeneSets)
 
 [ClusterGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/ClusterGeneSets)
 
