@@ -14,8 +14,8 @@ ShowExperimentdata(Object =man.Great.Object1 )
 ShowMeta(Object =man.Great.Object1 )
 ```
 ***
-## Combine, and cluster
-Here we combine and cluster the Gene-Sets. The CombineGeneSets function  calculates the distance between Gene-Sets which is further used for clustering. The distance by default is a Relative Risk (RR), however if desired a user supplied functuon can also be provided (see 1.4.6). The clustering can be done in 6 ways, kmeans, Kmeans per group, mclust, mclust per group, hierarchical, and hierarchical per group. depending on the data different clustering methods work better.
+## Combine gene sets
+Here we combine and cluster the Gene-Sets. The CombineGeneSets function  calculates the distance between Gene-Sets which is further used for clustering. The distance by default is a Relative Risk (RR), however if desired a user supplied functuon can also be provided (see 1.4.6). 
 
 ```{r Great with Background combine }
 
@@ -23,7 +23,15 @@ man.Great.Object2 <- CombineGeneSets(Object = man.Great.Object1)
 
 ```
 ## Optimal number of clusters
-Once we have combined the gene-sets we need to determine the optimal number of clusters, to do this we use the function OptimalGeneSets
+Once we have combined the gene-sets we need to determine the optimal number of clusters, to do this we use the function OptimalGeneSets.
+
+```{r Great with Background cluster }
+OptimalGeneSets(object = man.Great.Object2, method = "silhouette", max_cluster= 24, cluster_method = "kmeans", main= "Kmeans for 24 clusters")
+
+```
+
+## Cluster Gene sets 
+The clustering can be done in 4 ways, kmeans, Kmeans per group, hierarchical, and hierarchical per group. depending on the data different clustering methods work better.
 
 ```{r Great with Background cluster }
 man.Great.Object3 <- ClusterGeneSets(Object = man.Great.Object2, 
