@@ -19,7 +19,7 @@ Significant genes were analysed in both IPA and GREAT. For IPA canonical pathway
 
 ## Pipeline
 
-![Pipeline](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Figure1_20190826.png)
+![Pipeline](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/GeneSetCluster_Outline_revision.png)
 
 ## Pages
 Step 1A [Loading the data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-1A:-Loading-data)
