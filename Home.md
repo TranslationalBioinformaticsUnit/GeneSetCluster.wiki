@@ -12,6 +12,9 @@ However, it can become difficult to interpret the output of these tools when the
 
 So its better to review theses sets of genes together instead of investigating the many different Gene-Sets individually. This package does this by taking the sets of genes of every Gene-Set and calculates a distance between them.  The higher it is the greater overlap they have, the larger the distance. This distance score is then used to cluster the Gene-Sets together. By default the package uses the relative risk as a distance.
 
+This tool has been used in several scientific publications:
+[Citation list](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Citation-list)
+
 ### Example data
 Example data is taken from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111385. The data is DeSeq2 analyzed Transcriptome sequencing of WT and conditional-Tgfbr2 knockout microglia and CNS-repopulating monocyte-derived macrophages from C57BL/6 mouse in triplicates. The genes were picked in a comparison of microglia (uG) vs Macrophages (Mac) in both wild type (WT) and Tgfbr2 knock out (KO) with a 1E-06 pvalue cutoff. 
 
