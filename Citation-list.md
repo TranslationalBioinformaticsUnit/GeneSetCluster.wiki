@@ -1,4 +1,4 @@
-# Example data
+# GeneSetCluster 
 
 For examples of GeneSetCluster being used in scientific publications:
 
