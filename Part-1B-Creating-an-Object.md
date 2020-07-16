@@ -60,48 +60,45 @@ for(can.i in 1:nrow(MM10.IPA.WT.uGvsMac.Canonical))
   MM10.IPA.WT.uGvsMac.Canonical[can.i,"MoleculesCount"]<- length(mol.i)
 }
 
-head(MM10.IPA.WT.uGvsMac.Canonical)
-
-
 MM10.IPA.WT.uGvsMac.Canonical.filtered <- MM10.IPA.WT.uGvsMac.Canonical[MM10.IPA.WT.uGvsMac.Canonical$`-log(p-value)` > 1.31 & 
                                                                           MM10.IPA.WT.uGvsMac.Canonical$MoleculesCount > 5,]
 
+
+nrow(MM10.IPA.KO.uGvsMac.Canonical.filtered)
 nrow(MM10.IPA.WT.uGvsMac.Canonical.filtered)
-
-#We can see that we have 281 Gene-Sets which are significant according to our definition.
-
-
 ```
+![nrow filtered](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Capture_Loaded_Table_v3.PNG)
 
-We can see that we have 281 Gene-Sets which are significant according to our definition.
+We can see that we have 53 and 281 Gene-Sets respectivly which are significant according to our definition.
 
 
-**Creating Combine and clustering custom object**
+**Creating Combine**
 
-The combining and clustering works exactly the same as autoloaded objects.
+Now we combine
+* Pathways are just concatenated 
+* Molecules (aka the genes) are just concatenated 
+* groups is a string that is the length of the combined pathways with the repeating info.
+* Source is how the data was generated (for meta data reasons, not nessecary to add)
+* Type is what kind of data is it (for meta data reasons, not nessecary to add)
+* Structure is how the genes are presented, only important if you want to combine gene sets, the genes have to match, so the program wants to know its speaking the same language
+* organism, same as the structure, only important for combining gene sets (optional)
+* sep, how the genes in the molecules group are seperated. Important for readign the individual genes. 
+
 
 ```{r combining and clustering custom Object}
-Test.object2 <- CombineGeneSets(Object = Test.object1)
-Test.object3 <- ClusterGeneSets(Object = Test.object2, 
-                                                clusters = 4, 
-                                                method = "kmeans", 
-                                                order = "group")
+IPA.KOvsWT.PathwayObject <- ObjectCreator(Pathways = c(MM10.IPA.KO.uGvsMac.Canonical.filtered$`Ingenuity Canonical Pathways`,
+                                                       MM10.IPA.WT.uGvsMac.Canonical.filtered$`Ingenuity Canonical Pathways`), 
+                                          Molecules = c(MM10.IPA.KO.uGvsMac.Canonical.filtered$Molecules,
+                                                       MM10.IPA.WT.uGvsMac.Canonical.filtered$Molecules),
+                                          Groups = c(rep("KO", times = nrow(MM10.IPA.KO.uGvsMac.Canonical.filtered)),
+                                                     rep("WT", times = nrow(MM10.IPA.WT.uGvsMac.Canonical.filtered))),
+                                          Source = "IPA",
+                                          Type = "Canonical_Pathways",#Optional
+                                          structure = "SYMBOL",
+                                          organism ="Org.Mm.eg.db",
+                                          sep = ",")
 
 ```
-
-
-**Plotting custom Object**
-The plotting works the same as any other object. 
-
-
-```{r plotting random Object}
-PlotGeneSets(Object = Test.object3, fontsize =5,
-            legend = T,
-            annotation.mol=F,
-            main="Random genes", RR.max = 50)
-```
-
-![Object_creator_test](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Object_creator_test.png)
 
 
 ## Links
