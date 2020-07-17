@@ -20,6 +20,10 @@ Example data is taken from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GS
 
 Significant genes were analysed in both IPA and GREAT. For IPA canonical pathways and functional annotations were exported into a excel file with default settings. For GREAT data with and without a background of the sequencing samples was run and exported in tsv format. 
 
+For a basic script to analyse the data use:
+[Example Script](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Example-Script)
+
+
 ## Pipeline
 
 ![Pipeline](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/GeneSetCluster_Outline_revision.png)
