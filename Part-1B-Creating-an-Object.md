@@ -95,7 +95,7 @@ IPA.KOvsWT.PathwayObject <- ObjectCreator(Pathways = c(MM10.IPA.KO.uGvsMac.Canon
                                           Source = "IPA",
                                           Type = "Canonical_Pathways",#Optional
                                           structure = "SYMBOL",
-                                          organism ="Org.Mm.eg.db",
+                                          organism ="org.Mm.eg.db",
                                           sep = ",")
 
 ```
