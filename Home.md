@@ -40,3 +40,5 @@ Step 2B [User supplied distance function](https://github.com/TranslationalBioinf
 Step 2C [Highlighting-Genes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-2-C-Highlighting-Genes)
 
 Step 3 [Exporting Data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-3:-Exporting-data)
+
+Step 4 [Functional Investigation](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Functional-Investigation)
