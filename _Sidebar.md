@@ -1,3 +1,5 @@
+Example Script [Example](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Example-Script)
+
 Step 1A [Loading the data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-1A:-Loading-data)
 
 Step 1B [Creating an Object](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-1B-Creating-an-Object)
