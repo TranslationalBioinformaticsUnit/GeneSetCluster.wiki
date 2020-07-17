@@ -1,5 +1,7 @@
 ```{R code}
 
+require(devtools)
+install_github("https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/")
 require(GeneSetCluster)
 
 Canonical.files <- c(system.file("extdata", "MM10.IPA.KO.uGvsMac.Canonical_pathways.xls", package = "GeneSetCluster"),
@@ -44,14 +46,14 @@ IPA.KOvsWT <- ObjectCreator(Pathways = c(MM10.IPA.KO.uGvsMac.Canonical.sig$`Inge
                                           MM10.IPA.WT.uGvsMac.Canonical.sig$Molecules),
                             Groups = c(rep("KO", times=nrow(MM10.IPA.KO.uGvsMac.Canonical.sig)),
                                        rep("WT", times=nrow(MM10.IPA.WT.uGvsMac.Canonical.sig))), 
-                            Source = "IPA", Type = "Canonical", structure = "SYMBOLS", sep = ",", organism = "org.Mm.eg.db")
+                            Source = "IPA", Type = "Canonical", structure = "SYMBOL", sep = ",", organism = "org.Mm.eg.db")
 
 IPA.KOvsWT <- CombineGeneSets(IPA.KOvsWT)
 
 require(ggplot2)
 OptimalGeneSets(object = IPA.KOvsWT, method = "gap", max_cluster = 15, cluster_method = "kmeans", main = "IPA.KOvsWT")
 
-IPA.KOvsWT <- ClusterGeneSets(Object = IPA.KOvsWT, clusters = 10,method = "kmeans", order = "cluster" )
+IPA.KOvsWT <- ClusterGeneSets(Object = IPA.KOvsWT, clusters = 6,method = "kmeans", order = "cluster" )
 
 PlotGeneNetworks(IPA.KOvsWT, labels = F, RRmin = 5)
 PlotGeneSets(Object = IPA.KOvsWT, annotation.mol = F, main = "IPA.KOvsWT with 10 kmeans clusters")
@@ -60,14 +62,22 @@ PlotGeneSets(Object = IPA.KOvsWT, annotation.mol = F, main = "IPA.KOvsWT with 10
 ########################
 require(WebGestaltR)
 IPA.KOvsWT.ORA.all <- ORAGeneSets(Object = IPA.KOvsWT, ORA.returned = 10, unique.per.cluster = F)
-IPA.KOvsWT.ORA.unique <- ORAGeneSets(Object = IPA.KOvsWT, ORA.returned = 10, unique.per.cluster = T)
 
 View(IPA.KOvsWT.ORA.all)
-View(IPA.KOvsWT.ORA.unique)
+
+
 
 ########################
 IPA.KOvsWT.String.all <- GetSTRINGdbPerGeneSets(Object = IPA.KOvsWT, unique.per.cluster = F)
-IPA.KOvsWT.String.unique <- GetSTRINGdbPerGeneSets(Object = IPA.KOvsWT, unique.per.cluster = F)
+
+par(mfrow=c(2,3))
+
+plotSTRINGdbPerGeneSets(StringObject = IPA.KOvsWT.String.all, plot.cluster = 1)
+plotSTRINGdbPerGeneSets(StringObject = IPA.KOvsWT.String.all, plot.cluster = 2)
+plotSTRINGdbPerGeneSets(StringObject = IPA.KOvsWT.String.all, plot.cluster = 3)
+plotSTRINGdbPerGeneSets(StringObject = IPA.KOvsWT.String.all, plot.cluster = 4)
+plotSTRINGdbPerGeneSets(StringObject = IPA.KOvsWT.String.all, plot.cluster = 5)
+plotSTRINGdbPerGeneSets(StringObject = IPA.KOvsWT.String.all, plot.cluster = 6)
 
 
 ```
