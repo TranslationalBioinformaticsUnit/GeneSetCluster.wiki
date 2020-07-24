@@ -23,7 +23,7 @@ Significant genes were analysed in both IPA and GREAT. For IPA canonical pathway
 For a basic script to analyse the data use:
 [Example Script](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Example-Script)
 
-For a video user guide, check this link: [Youtube](https://youtu.be/4THy6gL8NA0)
+For a video user guide, check this link: [Youtube](https://youtu.be/aGS9CY4kJAQ)
 
 ## Pipeline
 
