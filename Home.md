@@ -43,3 +43,7 @@ Step 2C [Highlighting-Genes](https://github.com/TranslationalBioinformaticsUnit/
 Step 3 [Exporting Data](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Part-3:-Exporting-data)
 
 Step 4 [Functional Investigation](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Functional-Investigation)
+
+## Contact
+
+e-mail: ewoud.ewing@ki.se
