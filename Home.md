@@ -1,5 +1,5 @@
 # R package GeneSetCluster
-
+![](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/Logo_small.png)
 ## Overview 
 
 This is a package meant to be used to cluster together Gene-Sets from pathway tools such as [Ingenuity Pathway Analysis (IPA)](https://www.qiagenbioinformatics.com/products/ingenuity-pathway-analysis/), [GREAT](http://great.stanford.edu/public/html/index.php), [GSEA](http://software.broadinstitute.org/gsea/index.jsp) and others. Gene-Sets often appear significant when running such tools with the different labels representing the biological function of the gene sets.
