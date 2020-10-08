@@ -47,3 +47,7 @@ Step 4 [Functional Investigation](https://github.com/TranslationalBioinformatics
 ## Contact
 
 e-mail: ewoud.ewing@ki.se
+
+## Citation
+
+Ewing, E., Planell-Picola, N., Jagodic, M. et al. GeneSetCluster: a tool for summarizing and integrating gene-set analysis results. BMC Bioinformatics 21, 443 (2020). https://doi.org/10.1186/s12859-020-03784-z
