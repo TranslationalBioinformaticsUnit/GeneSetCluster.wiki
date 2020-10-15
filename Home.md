@@ -25,6 +25,9 @@ For a basic script to analyse the data use:
 
 For a video user guide, check this link: [Youtube](https://youtu.be/aGS9CY4kJAQ)
 
+[![Tutorial](https://img.youtube.com/vi/aGS9CY4kJAQ/0.jpg)](https://www.youtube.com/watch?v=aGS9CY4kJAQ)
+
+
 ## Pipeline
 
 ![Pipeline](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/GeneSetCluster_Outline_revision.png)
