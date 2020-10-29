@@ -5,7 +5,7 @@ When data wasnt run in GREAT or IPA the aproach can still be used. In fact it do
 
 **Loading IPA data**
 
-As an example we show that with simple information present the object can be created
+As an example we show that with simple information present the  [**PathwayObject**](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/PathwayObject)can be created
 ```{r Loading tables into R}
 
 require(GeneSetCluster)
