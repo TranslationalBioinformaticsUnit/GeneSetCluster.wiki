@@ -63,6 +63,14 @@ PlotGeneSets(Object =man.Great.Object3, fontsize = 3,
 ![Plotgenes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/plotgenes.png)
 ![Plotgenes](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/plotgenes2.png)
 
+### Breakup clusters
+It is possible to breakup clusters using BreakUpClusters. If the one cluster isnt quite as separated as preferred, you can break it ip into subclusters. It is possible to do this multiple times. 
+
+`man.Great.Object3 <- (Object = man.Great.Object3, breakup.cluster = 3, sub.cluster=3)   `
+
+![BreakupClusters](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/blob/master/fig/BreakUpCluster.V1.png) 
+
+
 ***
 ## PlotGeneNetworks
 Using the PlotGeneNetworks function the clusters can be visualized in a network. Its important to set a RR relation, meaning that if the RRmin is set to 0, any Gene set combo that has an distance larger than 0 between them will get an edge. The labels of the gene sets can be added if desired. 
