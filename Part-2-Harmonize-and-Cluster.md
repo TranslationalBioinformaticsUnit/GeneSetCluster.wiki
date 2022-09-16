@@ -23,7 +23,7 @@ man.Great.Object2 <- CombineGeneSets(Object = man.Great.Object1)
 
 ```
 ## Optimal number of clusters
-Once we have combined the gene-sets we need to determine the optimal number of clusters, to do this we use the function OptimalGeneSets.
+Once we have combined the gene-sets we need to determine the optimal number of clusters, to do this we use the function OptimalGeneSets. See more info here: [OptimalGeneSets](https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster/wiki/Optimal-clustering-methods)
 
 ```{r Great with Background cluster }
 OptimalGeneSets(object = man.Great.Object2, method = "silhouette", max_cluster= 24, cluster_method = "kmeans", main= "Kmeans for 24 clusters")
